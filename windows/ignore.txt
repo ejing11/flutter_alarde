@@ -1,0 +1,78 @@
+void main() {
+  // 1. Variables
+  int age = 21;
+  double height = 5.9;
+  String name = "Juan Dela Cruz";
+  bool isStudent = true;
+
+  // 2. List and Map
+  List<String> fruits = ["Apple", "Banana", "Mango"];
+  Map<String, int> grades = {"Math": 90, "English": 85};
+
+  print(fruits);
+  print(grades);
+
+  // 3. For loop
+  for (int i = 1; i <= 5; i++) {
+    print("For Loop Number: $i");
+  }
+
+  // 4. While loop
+  int j = 1;
+  while (j <= 5) {
+    print("While Loop Number: $j");
+    j++;
+  }
+
+  // 5. Constants
+  final String school = "UST";
+  const double pi = 3.1416;
+
+  // Comments are already added here explaining each part
+}
+You sent
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: const PrelimApp(),
+      debugShowCheckedModeBanner: false,
+    );
+  }
+}
+
+class PrelimApp extends StatelessWidget {
+  const PrelimApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Prelim App"),
+        backgroundColor: Colors.blue,
+      ),
+      body: const Center(
+        child: Text(
+          "Steps:\n1. Install Flutter SDK\n2. Install Android Studio/VSCode\n3. Setup emulator/device\n4. Create new project\n5. Run using flutter run\n\nDifference between Flutter and Dart:\n- Flutter is the UI toolkit/framework\n- Dart is the programming language",
+          textAlign: TextAlign.center,
+          style: TextStyle(fontSize: 16),
+        ),
+      ),
+      bottomNavigationBar: BottomNavigationBar(
+        backgroundColor: Colors.blueGrey,
+        items: const [
+          BottomNavigationBarItem(icon: Icon(Icons.home), label: "Home"),
+          BottomNavigationBarItem(icon: Icon(Icons.settings), label: "Settings"),
+        ],
+      ),
+    );
+  }
+}
